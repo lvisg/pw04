@@ -1,0 +1,54 @@
+<main class="container">
+  <h3>Cadastro</h3>
+  <b class="text-success">{{ mensagem }}</b>
+  <p class="mt-3">Preencha o formulário abaixo para se cadastrar:</p>
+
+  <form>
+    <div class="mb-3">
+      <label for="nome" class="form-label">Nome completo</label>
+      <input type="text" class="form-control" id="nome"
+             [(ngModel)]="nome" name="nome"
+             placeholder="Digite seu nome completo">
+    </div>
+
+    <div class="mb-3">
+      <label for="email" class="form-label">E-mail</label>
+      <input type="email" class="form-control" id="email"
+             [(ngModel)]="email" name="email"
+             placeholder="Digite seu e-mail">
+    </div>
+
+    <div class="mb-3">
+      <label for="telefone" class="form-label">Telefone</label>
+      <input type="text" class="form-control" id="telefone"
+             [(ngModel)]="telefone" name="telefone"
+             placeholder="Digite seu telefone">
+    </div>
+
+    <div class="mb-3">
+      <label for="cpf" class="form-label">CPF</label>
+      <input type="text" class="form-control" id="cpf"
+             [(ngModel)]="cpf" name="cpf"
+             placeholder="Digite seu CPF">
+    </div>
+
+    <div class="mb-3">
+      <label for="logradouro" class="form-label">Logradouro</label>
+      <input type="text" class="form-control" id="logradouro"
+             [(ngModel)]="logradouro" name="logradouro"
+             placeholder="Digite seu endereço">
+    </div>
+
+    <div class="mb-3">
+      <label for="senha" class="form-label">Senha</label>
+      <input type="password" class="form-control" id="senha"
+             [(ngModel)]="senha" name="senha"
+             placeholder="Crie uma senha">
+    </div>
+
+    <button type="button" class="btn btn-primary"
+            (click)="cadastrar(nome,email,telefone,cpf,logradouro,senha)">
+      Cadastre-se
+    </button>
+  </form>
+</main>

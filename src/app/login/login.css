@@ -1,0 +1,20 @@
+h3 {
+  margin: 2%;
+
+}
+
+form {
+  width: 550px;
+}
+
+#cadastro {
+  margin: 2%;
+}
+
+button, #cadastro, #reenvia-senha, p {
+  margin: 2% 0% 2% 0%;
+}
+
+#duvidas {
+  color: aqua;
+}

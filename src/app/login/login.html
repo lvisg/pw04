@@ -1,0 +1,30 @@
+<main class="container">
+  <h3>Identificação</h3>
+  <b>{{ mensagem }}</b>
+  <br>
+  <form>
+    <div class="mb-3 mt-3">
+      <label for="cpf" class="form-label">CPF</label>
+      <input type="text" class="form-control" id="cpf"
+             [(ngModel)]="cpf" name="cpf"
+             placeholder="Digite seu CPF">
+    </div>
+    <div class="mb-3">
+      <label for="senha" class="form-label">Senha</label>
+      <input type="password" class="form-control" id="senha"
+             [(ngModel)]="senha" name="senha"
+             placeholder="Informe sua senha">
+    </div>
+    <div class="form-check mb-3">
+      <label class="form-check-label">
+        <input class="form-check-input" type="checkbox" name="remember"> Manter Conectado
+      </label>
+    </div>
+    <button type="button" class="btn btn-primary" (click)="autenticar(cpf,senha)">Login</button>
+    <p>Ainda não possui conta? Cadastre-se agora:</p>
+    <button id="cadastro" onclick="window.location.href='cadastro'" type="button" class="btn btn-outline-secondary">Criar Conta</button>
+    <br><button id="reenvia-senha" onclick="window.location.href='reenvia-senha'" type="button" class="btn btn-outline-secondary">Esqueci a Senha</button>
+    <p>Dúvidas?<a href="contato">Fale conosco</a></p>
+  </form>
+
+</main>
